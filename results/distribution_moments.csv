@@ -1,0 +1,5 @@
+distribution,expected_value,variance
+Poisson,8.0,8.0
+Normal,5.0,2.25
+Uniform,5.0,1.3333333333333333
+Binomial,2.0,1.6
