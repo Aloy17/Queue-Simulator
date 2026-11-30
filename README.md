@@ -35,7 +35,7 @@ The project models an eight-hour service operation and compares the performance 
 Customer arrivals in each 15-minute interval are modelled using a Poisson random variable:
 
 $$
-N \sim \operatorname{Poisson}(\lambda)
+N \sim \mathrm{Poisson}(\lambda)
 $$
 
 The probability of observing k arrivals is:
@@ -87,7 +87,7 @@ E[S]=\frac{a+b}{2}
 $$
 
 $$
-\operatorname{Var}(S)=\frac{(b-a)^2}{12}
+\mathrm{Var}(S)=\frac{(b-a)^2}{12}
 $$
 
 ### Queue Waiting Time
