@@ -34,21 +34,21 @@ The project models an eight-hour service operation and compares the performance 
 
 Customer arrivals in each 15-minute interval are modelled using a Poisson random variable:
 
-\[
+$$
 N \sim \operatorname{Poisson}(\lambda)
-\]
+$$
 
-The probability of observing \(k\) arrivals is:
+The probability of observing k arrivals is:
 
-\[
+$$
 P(N=k)=\frac{e^{-\lambda}\lambda^k}{k!}
-\]
+$$
 
 For the default configuration, the arrival rate is:
 
-\[
+$$
 \lambda=8
-\]
+$$
 
 Therefore, the expected number of arrivals and the variance are both 8 per interval.
 
@@ -56,39 +56,39 @@ Therefore, the expected number of arrivals and the variance are both 8 per inter
 
 **Normal distribution**
 
-\[
+$$
 S\sim N(\mu,\sigma^2)
-\]
+$$
 
 Default parameters:
 
-\[
+$$
 \mu=5,\qquad \sigma=1.5
-\]
+$$
 
 Non-positive service durations are rejected and resampled.
 
 **Uniform distribution**
 
-\[
+$$
 S\sim U(a,b)
-\]
+$$
 
 Default parameters:
 
-\[
+$$
 a=3,\qquad b=7
-\]
+$$
 
 Its expected value and variance are:
 
-\[
+$$
 E[S]=\frac{a+b}{2}
-\]
+$$
 
-\[
+$$
 \operatorname{Var}(S)=\frac{(b-a)^2}{12}
-\]
+$$
 
 ### Queue Waiting Time
 
@@ -96,15 +96,15 @@ Customers are served in first-come, first-served order.
 
 For a customer arriving at time \(A_j\), whose assigned counter becomes available at time \(C_j\), the service start time is:
 
-\[
+$$
 B_j=\max(A_j,C_j)
-\]
+$$
 
 The waiting time is:
 
-\[
+$$
 W_j=B_j-A_j
-\]
+$$
 
 The simulation assigns each customer to the earliest available counter.
 
@@ -112,19 +112,19 @@ The simulation assigns each customer to the earliest available counter.
 
 The simulation is repeated over many operating days.
 
-For \(n\) customers, the average waiting time is:
+For n customers, the average waiting time is:
 
-\[
+$$
 \overline{W}=\frac{1}{n}\sum_{j=1}^{n}W_j
-\]
+$$
 
-For a selected waiting-time limit \(L\), the estimated probability of exceeding the limit is:
+For a selected waiting-time limit L, the estimated probability of exceeding the limit is:
 
-\[
+$$
 P(W>L)\approx
 \frac{\text{Number of customers with }W_j>L}
 {\text{Total number of customers}}
-\]
+$$
 
 ### Central Limit Theorem
 
